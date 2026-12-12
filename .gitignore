@@ -1,6 +1,7 @@
 .venv/
-pycache/
+__pycache__/
 *.py[cod]
 index/
 .env
 .ipynb_checkpoints/
+data/full_book.pdf
