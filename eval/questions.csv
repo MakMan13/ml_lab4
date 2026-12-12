@@ -1,0 +1,16 @@
+qid,question,pages,type,reference_answer
+q01,In what year did Auguste Comte reinvent the term sociology?,24,fact,1838
+q02,Who wrote The Sociological Imagination in 1959?,21,fact,C. Wright Mills
+q03,In what year did Karl Marx and Friedrich Engels publish The Communist Manifesto?,25,fact,1848
+q04,How many hours of television did the average American watch per day in 2018 according to the Bureau of Labor Statistics?,60,fact,2.8 hours
+q05,What is the definition of sociological imagination?,21,definition,The ability to understand how personal troubles are connected to wider public issues and history
+q06,What is the definition of culture in sociology?,78,definition,Shared beliefs values and practices that participants must learn
+q07,What is socialization?,131,definition,The process through which people are taught to be proficient members of a society
+q08,What is ethnocentrism?,81,definition,Evaluating and judging another culture based on how it compares to one's own cultural norms
+q09,How do material culture and nonmaterial culture differ?,78;79,multi_page,Material culture refers to the objects or belongings of a group while nonmaterial culture consists of the ideas attitudes and beliefs of a society
+q10,What is the difference between norms and values in a society?,83;86,multi_page,Values are a culture's standard for discerning what is good and just while norms are the visible and invisible rules of conduct through which societies are structured
+q11,How do micro-level and macro-level sociological analyses differ in what they study?,20,paraphrase,Micro-level sociology examines small groups and individual interactions whereas macro-level sociology looks at trends among and between large groups and societies
+q12,Why do functionalists view society as similar to a living organism?,30,paraphrase,Because just as organs work together to keep a human body functioning various social institutions work together to keep society stable and running smoothly
+q13,What is the sick role concept introduced by Talcott Parsons in medical sociology?,,unanswerable,Not in document
+q14,How does disengagement theory explain the process of aging in society?,,unanswerable,Not in document
+q15,What percentage of the global population lived in extreme poverty according to the 2023 World Bank report?,,unanswerable,Not in document
