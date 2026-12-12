@@ -1,0 +1,9 @@
+VARIANT = 13
+DOC_PATH = "data/document.pdf"
+EMB_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
+QUERY_PREFIX, PASSAGE_PREFIX = "", ""
+CHUNKS = {"A": (128, 16), "B": (384, 48)}
+LLM_MODEL = "qwen2.5:3b"
+TOP_K = 4
+THRESHOLD = 0.0
+SEED = 13

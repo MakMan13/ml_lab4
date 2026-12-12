@@ -1,0 +1,6 @@
+.venv/
+pycache/
+*.py[cod]
+index/
+.env
+.ipynb_checkpoints/
