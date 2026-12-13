@@ -1,4 +1,3 @@
-# src/eval_retrieval.py
 import csv
 import json
 import os

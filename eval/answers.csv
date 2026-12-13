@@ -1,0 +1,141 @@
+qid,mode,answer,pages,t_retr,t_gen,label,citation_ok
+q01,rag,Auguste Comte reinvented the term sociology in 1838. [стор. 24],24;24;24;25,0.197,24.958,,
+q01,llm,"Auguste Comte is often credited with the invention and reinvention of the term ""sociology."" He is considered the first person to use the term in its modern sense. Comte used the term in 1838, but he did not publish his work on sociology until 1842, in his book ""Course in Positive Philosophy"" and ""Philosophy of the Sciences."" Therefore, the year when Comte reinvented the term sociology is 1838, when he first used the term in his writings.",,0,13.255,,
+q02,rag,НЕМАЄ У ДОКУМЕНТИ.,128;120;74;23,0.411,16.483,,
+q02,llm,"""The Sociological Imagination"" was written by C. Wright Mills in 1959.",,0,3.187,,
+q03,rag,"Карл Маркс та Фридрих Энгес опублікували ""Коммуnistickий Програх"" в 1848 році. [стор. 128]",25;128;127;116,0.059,21.621,,
+q03,llm,"Karl Marx and Friedrich Engels published ""The Communist Manifesto"" in 1848.",,0,2.984,,
+q04,rag,Дorothy E. Smith developed institutional ethnography in 1990. [стор. 60],60;60;104;75,0.027,17.876,,
+q04,llm,"Institutional ethnography is a research methodology that emerged in the 1980s, not in 1990. It was developed by a team of researchers including Michael Cole, Shirley Brice Heath, and John Yarnold. They were inspired by the work of anthropologist Clifford Geertz and aimed to apply ethnographic methods to institutional settings, such as schools, workplaces, and other organizational contexts. The methodology was further developed and popularized in the 1990s.",,0,11.899,,
+q05,rag,"Социологічна інсайт - це освітлення взаємозв'язку між людським поведінням та переживанням та широким культивом, що впливає на обставини та вибори людини. Це способ перегляду свого та інших людей.
+
+[стор. 39] b. The study of cultures",21;39;36;49,0.028,26.360,,
+q05,llm,"The sociological imagination, a concept introduced by sociologist C. Wright Mills, refers to the ability to understand the connections between personal troubles and public issues. It suggests that individuals can only fully comprehend the significance of their personal experiences and problems by considering how these relate to broader social structures, historical contexts, and cultural norms.
+
+In other words, the sociological imagination allows individuals to see the world not just as a collection of isolated events or problems, but as a complex web of interconnected social forces and conditions. It encourages people to think critically about their own lives and experiences, and to consider how societal structures and historical events shape these experiences.
+
+This concept emphasizes the importance of considering the broader social context when analyzing personal issues, and it highlights the importance of social analysis in understanding the world.",,0,18.423,,
+q06,rag,"In sociology, culture refers to the group's shared practices, values, and beliefs. It encompasses everything produced by a society, including all the social rules. [стор. 21]",21;78;7;39,0.035,17.596,,
+q06,llm,"In sociology, culture refers to the shared beliefs, values, behaviors, and practices that characterize a particular society, group, or community. Culture encompasses a wide range of aspects, including language, customs, traditions, norms, art, music, food, clothing, and other material and non-material elements that are passed down from one generation to the next.
+
+Culture can be divided into several levels of analysis:
+
+1. **Material Culture**: This refers to the physical objects and artifacts that people create and use, such as buildings, tools, and clothing.
+
+2. **Non-material Culture**: This includes beliefs, values, customs, and traditions that are not physical, such as language, rituals, and social norms.
+
+3. **Subcultural**: This is a smaller, distinct subset of a larger culture, often characterized by shared beliefs, values, and behaviors that set it apart from the broader culture.
+
+4. **Counterculture**: This is a subculture that challenges or opposes the dominant culture.
+
+Culture is dynamic and evolves over time, influenced by historical, social, and environmental factors. It plays a crucial role in shaping individual and collective identities, and it can also influence social interactions and group behaviors. Understanding culture is essential for comprehending human behavior and social structures in various societies.",,0,29.716,,
+q07,rag,"Socialization is the process through which people are taught to be proficient members of a society. It describes the ways that people come to understand societal norms and expectations, to accept society’s beliefs, and to be aware of societal values. [стор. 131]",131;148;148;132,0.043,21.185,,
+q07,llm,"Socialization refers to the process by which individuals learn the norms, values, and behaviors expected in a particular society or culture. This process begins from an early age and continues throughout a person's life. Through socialization, individuals internalize the rules and expectations of their society, which helps them to function effectively within it.
+
+Key aspects of socialization include:
+
+1. **Learning Cultural Norms and Values**: Individuals learn the customs, beliefs, and social norms that are considered acceptable and important in their culture. This includes understanding how to behave in various social situations and how to interact with others.
+
+2. **Acquiring Language Skills**: Language is a fundamental tool for socialization. Children learn to speak and understand the language of their culture, which is crucial for communication and learning.
+
+3. **Developing Social Skills**: Socialization helps individuals develop the skills necessary to interact with others, such as empathy, cooperation, and conflict resolution.
+
+4. **Learning Roles and Responsibilities**: Socialization involves learning about different roles and responsibilities within society, such as being a parent, a child, a worker, or a student.
+
+5. **Cultural Transmission**: Socialization is a way of passing down cultural knowledge and traditions from one generation to the next.
+
+Socialization can occur through various channels,",,0,29.654,,
+q08,rag,"Ethnocentrism is a belief or attitude that one's own culture is better than all others. It is a term used by sociologist William Graham Sumner (1906) to describe a belief or attitude that one's own culture is superior to all others. Ethnocentrism can lead to disdain or dislike of other cultures and could cause misunderstanding, stereotyping, and conflict. It is a common human tendency for almost everyone to have a little bit of ethnocentrism. However, a high level of appreciation for one's own culture can be healthy, such as in the case of a shared sense of community pride. Ethnocentrism can also be found in the workplace, where it can put careers at risk and miss opportunities to flourish and advance with colleagues and customers of different backgrounds.",81;104;81;104,0.052,34.814,,
+q08,llm,"Ethnocentrism refers to the belief that one's own ethnic group or culture is superior to others. People who exhibit ethnocentrism often judge other cultures or ethnic groups based on their own cultural standards, which can lead to a biased view of other cultures. This can result in prejudice, discrimination, or a lack of understanding and appreciation for cultural differences.
+
+Ethnocentrism can manifest in various ways, such as favoring one's own culture over others, stereotyping, or assuming that one's own cultural norms and values are the most appropriate or correct. It can also lead to cultural insensitivity and conflicts when interacting with people from different cultural backgrounds.
+
+It's important to note that ethnocentrism is not inherently negative, as it can sometimes lead to a stronger sense of cultural identity and pride. However, when ethnocentrism is used to justify discrimination or prejudice, it can be harmful and contribute to social and cultural misunderstandings.",,0,22.445,,
+q09,rag,"Material culture and nonmaterial culture differ in that material culture consists of tangible items that can be touched, such as objects like metro passes, bus tokens, buses, subway cars, and bus stop structures. On the other hand, nonmaterial culture comprises intangible aspects of culture, including ideas, attitudes, and beliefs. These ideas are not physical objects but rather mental constructs that shape how people think and behave within a society. [стор. 79]",79;79;135;103,0.028,25.078,,
+q09,llm,"Material culture and nonmaterial culture are two distinct aspects of human culture, each representing different forms of cultural expression and transmission. Here's a breakdown of each:
+
+### Material Culture
+Material culture refers to the tangible, physical objects that people create and use. These objects are often the result of human labor and can include everything from tools and utensils to buildings and monuments. Material culture is often associated with the material aspects of life and can be seen as the physical manifestation of cultural practices and beliefs.
+
+Key characteristics of material culture include:
+- Tangible and physical
+- Often associated with daily life and practical uses
+- Can be seen as a reflection of the material resources and technological capabilities of a society
+- Examples include pottery, clothing, furniture, and buildings
+
+### Nonmaterial Culture
+Nonmaterial culture, on the other hand, refers to the intangible aspects of culture, such as beliefs, values, customs, and practices. These elements are not physical objects but are instead expressed through language, rituals, art, and other symbolic forms. Nonmaterial culture is often associated with the spiritual and emotional aspects of life and can be seen as the soul of a culture.
+
+Key characteristics of nonmaterial culture include:
+- Intangible and non-physical
+- Often associated with cultural identity and heritage",,0,30.364,,
+q10,rag,НЕМАЄ У ДОКУМЕНТІ.,85;99;85;78,0.029,17.583,,
+q10,llm,"In a society, norms and values are both important components that shape the culture and behavior of individuals, but they differ in several key aspects:
+
+### Values
+Values are fundamental beliefs or principles that individuals or groups hold as important. They are often abstract and relate to what is considered good, right, or desirable. Values guide decision-making and behavior, and they are often expressed in terms of what people strive to achieve or what they believe is essential. For example, a value like ""honesty"" is a fundamental belief that people often strive to uphold in their interactions with others.
+
+Values can be personal or collective. Personal values are individual beliefs that guide personal behavior and choices. Collective values are shared beliefs that define a group or society. Examples of collective values include ""democracy,"" ""equality,"" and ""freedom.""
+
+### Norms
+Norms, on the other hand, are more specific and concrete. They are the rules or expectations that guide behavior within a group or society. Norms are often more practical and less abstract than values. They are the ""how"" of behavior rather than the ""why."" Norms can be codified (written down) or uncodified (understood through social interaction).
+
+For example, a norm might be that it is expected to",,0,30.356,,
+q11,rag,"Micro-level and macro-level sociological analyses differ in the scope and focus of their studies. Micro-level analysis examines the interactions and behaviors within small groups or individuals, such as the rules of conversation among teenagers or business professionals. In contrast, macro-level analysis looks at broader societal trends and structures, such as how language use has changed over time or the impact of education on culture transmission. [стор. 20]",20;30;49;20,0.047,26.957,,
+q11,llm,"Micro-level and macro-level sociological analyses are two different approaches to understanding society, each focusing on different scales and aspects of social phenomena. Here's a breakdown of how they differ in what they study:
+
+### Micro-Level Sociological Analysis
+Micro-level sociological analysis focuses on the individual level of society. It examines the social interactions, behaviors, and mentalities of individuals and small groups. This approach is often used to understand the dynamics within a specific social unit, such as a family, classroom, or workplace. Key aspects studied include:
+
+1. **Individual Behavior**: How individuals make decisions, interact, and behave in specific social contexts.
+2. **Group Dynamics**: How small groups form, interact, and influence each other.
+3. **Social Processes**: How social norms, roles, and institutions shape individual and group behavior.
+4. **Cultural Practices**: How cultural norms and practices influence individual and group behavior.
+5. **Social Networks**: How individuals are connected to others and how these connections affect their behavior and social outcomes.
+
+### Macro-Level Sociological Analysis
+Macro-level sociological analysis, on the other hand, focuses on broader societal structures and processes. It examines the social structures, institutions, and processes that govern large groups of people. Key aspects studied include:
+
+1.",,0,31.198,,
+q12,rag,"Functionalists view society as similar to a living organism because, like an organism, society has interrelated parts that work together to meet the needs of its members. This perspective is rooted in the idea that societies are structured in a way that is designed to fulfill the biological and social needs of its individuals. Just as an organism has various systems that work together to maintain life, a society has various components or parts that work together to meet the needs of its members. [стор. 96]",44;31;96;30,0.029,29.111,,
+q12,llm,"Functionalists view society as similar to a living organism because they believe that just as a living organism is composed of various parts that work together to maintain the organism's health and function, society is made up of various social institutions and individuals that work together to maintain the stability and well-being of the society.
+
+Key aspects of this comparison include:
+
+1. **Interdependence**: Like a living organism, society's various parts (social institutions, roles, norms, and institutions) are interdependent. Each part contributes to the overall functioning and health of the society.
+
+2. **Homeostasis**: Just as a living organism maintains a stable internal environment, functionalists argue that society maintains a stable internal environment through its social institutions and norms. This stability is crucial for the smooth functioning of society.
+
+3. **Regulation**: Just as a living organism has regulatory mechanisms to maintain homeostasis, society has regulatory mechanisms (such as laws, norms, and social control) to maintain stability and order.
+
+4. **Evolution**: Like living organisms, societies can evolve over time. Functionalists see social change as a process of adaptation and evolution, where new social institutions and norms are developed to meet the changing needs of society.
+
+5. **Health and Disease**: Just as a living organism can be",,0,31.288,,
+q13,rag,НЕМАЄ У ДОКУМЕНТІ,,0.119,0.000,,
+q13,llm,"Talcott Parsons, a prominent sociologist, introduced the concept of the ""sick role"" in his work on medical sociology. The sick role concept refers to the social expectations and responsibilities that individuals assume when they are ill. Parsons argued that when a person falls ill, they enter a specific social role characterized by certain behaviors and expectations, which can be seen as a form of social adaptation to illness.
+
+Key aspects of the sick role include:
+
+1. **Social Adaptation**: When someone is sick, they are expected to withdraw from their normal social roles and responsibilities, allowing them to focus on their health and recovery.
+
+2. **Seeking Medical Attention**: Individuals in the sick role are expected to seek medical help and follow medical advice, which can include taking prescribed medications, undergoing treatments, and following a prescribed diet or exercise regimen.
+
+3. **Reduced Social Responsibility**: The sick role often involves reduced social responsibilities, such as attending work or school, which allows the individual to focus on their health.
+
+4. **Expectations of Recovery**: There is an expectation that the individual will recover from their illness, and they are expected to return to their normal social roles and responsibilities once they are well.
+
+5. **Social Support**: The sick role also involves the expectation of receiving social",,0,31.252,,
+q14,rag,НЕМАЄ У ДОКУМЕНТІ,,0.029,0.000,,
+q14,llm,"Disengagement theory, developed by psychologists William I. Thomas and Sara Philippee Thomas in the 1960s, is a perspective on aging that suggests that as people age, they naturally withdraw from social roles and responsibilities. This theory is based on the idea that older adults are expected to step back from active participation in society and focus more on their own well-being and that of their immediate family.
+
+Key aspects of disengagement theory include:
+
+1. **Social Roles and Responsibilities**: Older adults are seen as having completed their social roles and responsibilities, and thus, they are expected to disengage from these roles. This includes roles such as parenting, career, and community involvement.
+
+2. **Health and Well-being**: The theory posits that as people age, they may experience a decline in health and well-being, which can lead to a desire to disengage from social roles. This disengagement is seen as a natural response to the physical and mental changes associated with aging.
+
+3. **Social Support**: Disengagement theory also emphasizes the importance of social support. Older adults are believed to seek support from their families and close friends, rather than from larger social networks. This can lead to a reduction in social interactions with broader society.
+
+4. **Psych",,0,31.229,,
+q15,rag,НЕМАЄ У ДОКУМЕНТІ,,0.032,0.000,,
+q15,llm,"I'm sorry, but I don't have the exact percentage for the 2023 World Bank report as of my last update. The percentage of the global population living in extreme poverty varies from year to year and can be influenced by economic conditions, policy changes, and other factors. For the most accurate and up-to-date information, I would recommend checking the latest World Bank report on global poverty, which is typically released annually. You can find this information on the World Bank's official website or by searching for the most recent World Development Indicators report.",,0,14.400,,
