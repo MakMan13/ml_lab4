@@ -1,0 +1,43 @@
+@startuml
+title Діаграма послідовності: виклик ask() для конфігурації A (128/16), метод dense
+autonumber
+
+actor "Клієнт / Оцінювач\n(rag.py / experiment.py)" as Caller
+participant "rag.py\nask()" as Rag
+participant "index.py\nsearch()" as Index
+participant "SentenceTransformer\n(all-MiniLM-L6-v2)" as EmbModel
+database "index/\n(records_A + vectors_A)" as VecStore
+participant "Ollama API\n(qwen2.5:3b)" as LLM
+
+Caller -> Rag : ask(question, records_A, emb_model,\nk=4, threshold=0.54)
+activate Rag
+
+Rag -> Index : search(question, records_A,\nemb_model, top_k=4)
+activate Index
+
+Index -> EmbModel : encode([question],\nnormalize_embeddings=True)
+activate EmbModel
+EmbModel --> Index : q_vec (dim=384)
+deactivate EmbModel
+
+Index -> VecStore : косинусна схожість\nscores = vectors_A @ q_vec
+activate VecStore
+VecStore --> Index : hits = [(score_1, rec_1), ... (score_4, rec_4)]\n(top_k=4 чанків конфігурації A: 128/16)
+deactivate VecStore
+
+Index --> Rag : hits (відсортовані за спаданням score)
+deactivate Index
+
+alt hits порожній або max_score < 0.54 (THRESHOLD)
+    Rag --> Caller : ("НЕМАЄ У ДОКУМЕНТІ.", [], t_retr, t_gen=0.0)
+else max_score >= 0.54 (THRESHOLD)
+    Rag -> Rag : формування контексту з top_k=4 чанків\nта системного промпту з вимогою [стор. N]
+    Rag -> LLM : generate / chat(model="qwen2.5:3b",\nprompt, options={"num_predict": 256})
+    activate LLM
+    LLM --> Rag : згенерована відповідь з посиланнями [стор. N]
+    deactivate LLM
+    Rag --> Caller : (answer_text, pages, t_retr, t_gen)
+end
+
+deactivate Rag
+@enduml

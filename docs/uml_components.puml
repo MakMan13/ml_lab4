@@ -1,0 +1,76 @@
+@startuml
+title Діаграма компонентів RAG-конвеєра (Варіант 13: dense, A 128/16, TOP_K=4, THRESHOLD=0.54)
+skinparam componentStyle rectangle
+skinparam packageStyle folder
+left to right direction
+
+node "Зовнішні моделі та сервіси" {
+  component "SentenceTransformer\n(all-MiniLM-L6-v2,\nmax_seq_length=256)" as EmbModel
+  component "Ollama API\n(qwen2.5:3b,\nnum_predict=256)" as LLM
+}
+
+package "Конфігурація" {
+  [src/config.py\nVARIANT=13\nBEST_CHUNK="A" (128/16)\nCHUNKS["B"]=(384, 48)\nBEST_METHOD="dense"\nTOP_K=4, THRESHOLD=0.54] as Config
+}
+
+package "Етап 1: Індексація та оцінка пошуку" {
+  [src/ingest.py] as Ingest
+  [src/chunking.py\nmake_chunks()] as Chunking
+  [src/index.py\nbuild_index(), search()] as IndexMod
+  [src/eval_retrieval.py\nload_questions(), load_index_json()] as EvalRetr
+}
+
+package "Етап 2: Відповідь на запитання та оцінка" {
+  [src/rag.py\nask(), ask_llm_only()] as RagMod
+  [src/eval_answrers.py] as EvalAns
+  [src/experiment.py\n(Е11: обрізання B > 256)] as ExpMod
+}
+
+folder "Сховища даних та артефакти" {
+  file "data/document.pdf" as PdfDoc
+  file "data/pages.json" as PagesJson
+  file "data/chunks_A.json\ndata/chunks_B.json" as ChunksJson
+  folder "index/\n(vectors_*.npy, records_*.json)" as IndexDir
+  file "eval/questions.csv" as QuestionsCsv
+  file "eval/retrieval_metrics.csv" as RetrMetricsCsv
+  file "eval/answers.csv\neval/answers_labeled.csv" as AnswersCsv
+  file "eval/experiment_E11*.csv\nreports/figures/*.png" as ReportsDir
+}
+
+' Зв'язки конфігурації
+Config ..> Chunking
+Config ..> IndexMod
+Config ..> EvalRetr
+Config ..> RagMod
+Config ..> ExpMod
+
+' Потік Етапу 1 (Індексація)
+PdfDoc --> Ingest : парсинг сторінок
+Ingest --> PagesJson : запис
+PagesJson --> Chunking : читання тексту
+Chunking --> ChunksJson : A (128/16), B (384/48)
+ChunksJson --> IndexMod : чанки
+IndexMod --> EmbModel : encode(texts)
+EmbModel --> IndexMod : нормалізовані вектори
+IndexMod --> IndexDir : збереження індексу
+IndexDir --> EvalRetr : пошук top_k
+QuestionsCsv --> EvalRetr : запитання + gold pages
+EvalRetr --> RetrMetricsCsv : Hit@k, MRR
+
+' Потік Етапу 2 (Відповідь на запитання та аналіз)
+QuestionsCsv --> RagMod : запитання користувача
+IndexDir --> RagMod : завантаження A (128/16)
+RagMod --> EmbModel : encode(query)
+RagMod --> LLM : генерація відповіді\n(якщо max_score >= 0.54)
+RagMod --> AnswersCsv : rag та llm відповіді
+AnswersCsv --> EvalAns : підрахунок метрик
+EvalAns --> ReportsDir : графіки 05, 06
+
+' Додатковий експеримент E11
+IndexDir --> ExpMod : порівняння A vs B
+QuestionsCsv --> ExpMod
+AnswersCsv --> ExpMod
+EmbModel --> ExpMod : tokenizer + encode()
+LLM --> ExpMod : генерація для B
+ExpMod --> ReportsDir : таблиця E11, графік 07
+@enduml
